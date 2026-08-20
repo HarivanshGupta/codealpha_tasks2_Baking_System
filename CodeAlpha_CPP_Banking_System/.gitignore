@@ -1,0 +1,20 @@
+# Build artifacts
+build/
+*.exe
+*.out
+*.o
+*.obj
+banking_system
+banking_tests
+
+# Data generated at runtime (demo/local persistence — do not commit)
+data/*.txt
+data/*.tmp
+!data/.gitkeep
+
+# Editor / OS files
+.vscode/
+.vs/
+*.swp
+.DS_Store
+Thumbs.db
